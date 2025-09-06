@@ -1,0 +1,20 @@
+{
+  "name": "sraper-as-service",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "cheerio-get-css-selector": "^2.0.0",
+    "nodemon": "^3.1.10",
+    "puppeteer": "^24.19.0"
+  }
+}
